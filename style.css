@@ -1,0 +1,514 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:rgba(15,23,42,0.8);
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:700;
+    color:#22c55e;
+}
+
+.logo i{
+    margin-right:8px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#22c55e;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding:40px;
+
+    background:
+    radial-gradient(circle at top left,
+    #22c55e33,
+    transparent 40%),
+
+    radial-gradient(circle at bottom right,
+    #3b82f633,
+    transparent 40%),
+
+    #0f172a;
+}
+
+.hero h1{
+    font-size:4rem;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:#cbd5e1;
+    max-width:700px;
+    margin:auto;
+}
+
+.hero button{
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border:none;
+    border-radius:50px;
+
+    background:#22c55e;
+    color:white;
+
+    font-size:1rem;
+    font-weight:600;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 25px #22c55e66;
+}
+
+/* ==========================
+   SECTIONS
+========================== */
+
+section{
+    padding:100px 8%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:35px;
+    text-align:center;
+
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#22c55e;
+}
+
+.card i{
+    font-size:2.5rem;
+    color:#22c55e;
+    margin-bottom:15px;
+}
+
+.card h1{
+    margin-top:10px;
+    color:#22c55e;
+}
+
+.description{
+    margin-top:40px;
+    text-align:center;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+
+    color:#cbd5e1;
+    font-size:1.1rem;
+}
+
+/* ==========================
+   FORMULA CARD
+========================== */
+
+.formula-card{
+    max-width:800px;
+    margin:auto;
+
+    padding:40px;
+
+    background:rgba(255,255,255,0.05);
+
+    border-radius:25px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.formula-card h1{
+    color:#22c55e;
+    margin:20px 0;
+}
+
+.formula-card p{
+    margin:10px 0;
+    color:#cbd5e1;
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+}
+
+thead{
+    background:#22c55e;
+}
+
+thead th{
+    padding:18px;
+}
+
+tbody td{
+    padding:16px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+tbody tr:hover{
+    background:rgba(255,255,255,.03);
+}
+
+/* ==========================
+   GRAPH
+========================== */
+
+#graph{
+    max-width:1100px;
+    margin:auto;
+}
+
+canvas{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+}
+
+/* ==========================
+   SOLUTION
+========================== */
+
+.solution{
+    max-width:900px;
+    margin:auto;
+
+    background:rgba(255,255,255,.05);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.solution p{
+    margin:10px 0;
+    color:#cbd5e1;
+}
+
+.solution span{
+    color:#22c55e;
+}
+
+.solution h1{
+    margin-top:20px;
+}
+
+/* ==========================
+   REFLECTION
+========================== */
+
+.reflection{
+    max-width:900px;
+    margin:auto;
+
+    background:rgba(255,255,255,.05);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    text-align:center;
+    padding:40px;
+
+    color:#94a3b8;
+
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#22c55e;
+    border-radius:50px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    section{
+        padding:80px 6%;
+    }
+
+}
+/* ==========================
+   SCROLL ANIMATION
+========================== */
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:all .8s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+.dashboard{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+margin-bottom:40px;
+
+}
+
+.dashboard-card{
+
+padding:35px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:20px;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.progress-container{
+
+margin:40px auto;
+
+max-width:700px;
+
+}
+
+.progress-bar{
+
+height:28px;
+
+background:#1e293b;
+
+border-radius:50px;
+
+overflow:hidden;
+
+}
+
+.progress-fill{
+
+width:0%;
+
+height:100%;
+
+background:linear-gradient(90deg,#22c55e,#16a34a);
+
+transition:.7s;
+
+}
+
+#progressText{
+
+margin-top:15px;
+
+text-align:center;
+
+font-size:1.2rem;
+
+font-weight:600;
+
+}
+
+.center{
+
+display:flex;
+
+justify-content:center;
+
+}
+
+#depositBtn{
+
+padding:18px 40px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:50px;
+
+background:#22c55e;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+#depositBtn:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 20px #22c55e88;
+
+}

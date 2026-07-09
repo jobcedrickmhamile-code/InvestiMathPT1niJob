@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InvestiMath</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            InvestiMath
+
+        </div>
+
+        <ul>
+
+            <li><a href="#goal">Goal</a></li>
+
+            <li><a href="#math">Math</a></li>
+
+            <li><a href="#tracker">Tracker</a></li>
+
+            <li><a href="#graph">Graph</a></li>
+
+            <li><a href="#reflection">Reflection</a></li>
+
+        </ul>
+
+    </nav>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Grow Your Savings with Mathematics</h1>
+
+            <p>
+
+                Performance Task 1.1
+
+                Using Arithmetic Sequences to Build a Financial Plan
+
+            </p>
+
+            <a href="#goal">
+
+                <button>
+
+                    Start Planning
+
+                </button>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= GOAL ================= -->
+
+    <section id="goal">
+
+        <h2>Financial Goal</h2>
+
+        <div class="dashboard">
+
+    <div class="dashboard-card">
+
+        <h3>
+            🎯 Savings Goal
+        </h3>
+
+        <h1>
+            ₱6,000
+        </h1>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h3>
+
+            💰 Current Savings
+
+        </h3>
+
+        <h1 id="currentSavings">
+
+            ₱0
+
+        </h1>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h3>
+
+            📅 Month
+
+        </h3>
+
+        <h1 id="currentMonth">
+
+            0
+
+        </h1>
+
+    </div>
+
+</div>
+
+<div class="progress-container">
+
+    <div class="progress-bar">
+
+        <div class="progress-fill" id="progressFill"></div>
+
+    </div>
+
+    <p id="progressText">
+
+        0%
+
+    </p>
+
+</div>
+
+<div class="center">
+
+<button id="depositBtn">
+
+Deposit ₱500
+
+</button>
+
+</div>
+            <div class="card">
+
+                <i class="fa-solid fa-piggy-bank"></i>
+
+                <h3>Monthly Savings</h3>
+
+                <h1>₱500</h1>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar"></i>
+
+                <h3>Estimated Time</h3>
+
+                <h1>12 Months</h1>
+
+            </div>
+
+        </div>
+
+        <div class="description">
+
+            <p>
+
+                I want to buy a bicycle worth <strong>₱6,000.</strong>
+
+                To achieve this goal, I will save
+
+                <strong>₱500 every month</strong>
+
+                from my allowance.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= MATH ================= -->
+
+    <section id="math">
+
+        <h2>Mathematical Model</h2>
+
+        <div class="formula-card">
+
+            <h3>Arithmetic Sequence</h3>
+
+            <h1>
+
+                aₙ = a₁ + (n − 1)d
+
+            </h1>
+
+            <br>
+
+            <p>
+
+                First Term (a₁) = ₱500
+
+            </p>
+
+            <p>
+
+                Common Difference (d) = ₱500
+
+            </p>
+
+            <p>
+
+                nth Term = Total Savings after n Months
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= TABLE ================= -->
+
+    <section id="tracker">
+
+        <h2>Savings Tracker</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Month</th>
+
+                    <th>Total Savings</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableBody">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+
+
+
+
+
+
+    <!-- ================= GRAPH ================= -->
+
+    <section id="graph">
+
+        <h2>Savings Growth</h2>
+
+        <canvas id="myChart"></canvas>
+
+    </section>
+
+
+
+
+
+
+
+
+    <!-- ================= CALCULATIONS ================= -->
+
+    <section>
+
+        <h2>Solution</h2>
+
+        <div class="solution">
+
+            <h3>Given</h3>
+
+            <p>a₁ = 500</p>
+
+            <p>d = 500</p>
+
+            <p>n = 12</p>
+
+            <br>
+
+            <h3>Formula</h3>
+
+            <p>aₙ = a₁ + (n−1)d</p>
+
+            <br>
+
+            <h3>Substitution</h3>
+
+            <p>a₁₂ = 500 + (12−1)(500)</p>
+
+            <p>a₁₂ = 500 + 5500</p>
+
+            <p>a₁₂ = ₱6,000</p>
+
+            <br>
+
+            <h2>Answer:</h2>
+
+            <h1>
+
+                It will take
+
+                <span>12 Months</span>
+
+                to buy the bicycle.
+
+            </h1>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+    <!-- ================= REFLECTION ================= -->
+
+    <section id="reflection">
+
+        <h2>Reflection</h2>
+
+        <div class="reflection">
+
+            <p>
+
+                I’ll admit, I never thought math would actually help me in the real world. But breaking down my savings goals using arithmetic sequences was a total eye-opener. Seeing the numbers climb month by month made my financial goals feel tangible, not just like wishful thinking. It’s pretty cool to realize that what we're learning in class can actually give me control over my own money.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        Created by
+
+        <strong>Job Cedrick Hamile 11 - Curie</strong>
+
+        <br><br>
+
+        General Mathematics
+
+        <br>
+
+        Performance Task 1.1
+
+    </footer>
+
+
+
+
+
+
+    <!-- Chart.js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
