@@ -67,68 +67,263 @@ nav a:hover{
     color:#22c55e;
 }
 
-/* ==========================
-   HERO SECTION
-========================== */
+/*=========================
+HERO
+=========================*/
 
 .hero{
+
+    position:relative;
+
     min-height:100vh;
 
     display:flex;
+
     justify-content:center;
+
     align-items:center;
+
     text-align:center;
 
-    padding:40px;
+    overflow:hidden;
 
-    background:
-    radial-gradient(circle at top left,
-    #22c55e33,
-    transparent 40%),
+    background:linear-gradient(
+    135deg,
+    #07131f,
+    #0f172a,
+    #07131f);
 
-    radial-gradient(circle at bottom right,
-    #3b82f633,
-    transparent 40%),
+}
 
-    #0f172a;
+/* glowing circles */
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(70px);
+
+    animation:float 8s ease-in-out infinite;
+
+}
+
+.c1{
+
+    width:350px;
+    height:350px;
+
+    background:#16a34a55;
+
+    top:-120px;
+    left:-80px;
+
+}
+
+.c2{
+
+    width:300px;
+    height:300px;
+
+    background:#3b82f655;
+
+    right:-100px;
+    top:100px;
+
+}
+
+.c3{
+
+    width:250px;
+    height:250px;
+
+    background:#22c55e55;
+
+    bottom:-100px;
+    left:20%;
+
+}
+
+.c4{
+
+    width:180px;
+    height:180px;
+
+    background:#38bdf855;
+
+    bottom:80px;
+    right:25%;
+
+}
+
+/* floating icons */
+
+.floating-icons i{
+
+    position:absolute;
+
+    color:rgba(255,255,255,.12);
+
+    animation:rise 12s linear infinite;
+
+}
+
+.coin1{
+
+    font-size:70px;
+
+    left:10%;
+
+    animation-delay:0s;
+
+}
+
+.coin2{
+
+    font-size:60px;
+
+    left:80%;
+
+    animation-delay:2s;
+
+}
+
+.coin3{
+
+    font-size:65px;
+
+    left:55%;
+
+    animation-delay:5s;
+
+}
+
+.coin4{
+
+    font-size:55px;
+
+    left:30%;
+
+    animation-delay:8s;
+
+}
+
+/* hero */
+
+.hero-text{
+
+    z-index:10;
+
+    max-width:900px;
+
 }
 
 .hero h1{
-    font-size:4rem;
-    line-height:1.2;
+
+    font-size:4.5rem;
+
     margin-bottom:20px;
+
+    line-height:1.1;
+
 }
 
 .hero p{
-    font-size:1.2rem;
+
     color:#cbd5e1;
-    max-width:700px;
-    margin:auto;
+
+    font-size:1.25rem;
+
+}
+
+.hero-bike{
+
+    font-size:110px;
+
+    margin:35px 0;
+
+    animation:bounce 2s infinite;
+
 }
 
 .hero button{
-    margin-top:30px;
 
-    padding:15px 35px;
+    margin-top:20px;
+
+    padding:18px 42px;
 
     border:none;
+
     border-radius:50px;
 
+    font-size:18px;
+
     background:#22c55e;
+
     color:white;
 
-    font-size:1rem;
-    font-weight:600;
-
     cursor:pointer;
+
     transition:.3s;
+
 }
 
 .hero button:hover{
-    transform:translateY(-3px);
-    box-shadow:0 0 25px #22c55e66;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 30px #22c55e99;
+
 }
 
+/* animations */
+
+@keyframes rise{
+
+0%{
+
+transform:translateY(120vh) rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-30px);
+
+}
+
+}
+
+@keyframes bounce{
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+}
 /* ==========================
    SECTIONS
 ========================== */
