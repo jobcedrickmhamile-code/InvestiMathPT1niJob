@@ -348,4 +348,32 @@ window.addEventListener("scroll",()=>{
 // INITIALIZE
 // ----------------------
 
+
 updateDashboard();
+// Floating Bike Animation
+
+const bike = document.querySelector(".hero-bike");
+
+setInterval(()=>{
+
+    bike.animate([
+
+        {
+            transform:"rotate(-2deg)"
+        },
+
+        {
+            transform:"rotate(2deg)"
+        },
+
+        {
+            transform:"rotate(-2deg)"
+        }
+
+    ],{
+
+        duration:1500
+
+    });
+
+},1500);
